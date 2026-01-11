@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    line-height: 1.5;
+}
+
+.main {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 100px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.header h1{
+    color: rgb(4, 4, 121);
+    margin-right: 100px;
+}
+
+.nav-btns {
+    display: flex;
+    gap: 12px;
+}
+
+.nav-btns button {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #dcdcdc;
+    background:green ;
+    color:#ffffff ;
+    font-size: 25px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-btns button:hover {
+    background-color: #3eac3a;
+}
+
+.nav-btns button:active {
+    transform: scale(0.95);
+}
+
+/* .slider-cards {
+} */
+
+
+.card {
+    background-color: #f3f3f3;
+    border-radius: 10px;
+    padding: 24px;
+    width: 450px;
+    height: 350px;
+    margin-right: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.name-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.initial {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #b9b8b8;
+}
+
+.name-title .name {
+    color: #000000;
+    font-weight: 600;
+}
+
+.ratings {
+    color: #f5b400;
+    /* gold */
+    font-size: 16px;
+}
+
+.card h2 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 14px;
+    color: #787878;
+    font-style: italic;
+}
+
+@media (max-width: 1024px) {
+
+    .main {
+        padding: 40px 16px;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 300px;
+        margin-right: 24px;
+    }
+
+    .nav-btns button {
+        background: #ffffff;
+        color: rgb(20, 197, 20);
+    }
+
+    .nav-btns button:hover {
+        background-color: #f5f5f5;
+    }
+
+    .card p {
+        font-style: italic;
+    }
+}
+
+@media (max-width: 600px) {
+    .main {
+        padding: 32px 14px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .nav-btns {
+        gap: 8px;
+    }
+
+    .nav-btns button {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+        background: #ffffff;
+        color: rgb(20, 197, 20);
+    }
+
+    .nav-btns button:hover {
+        background-color: #f5f5f5;
+    }
+
+    .card {
+        width: 85vw;
+        margin-right: 16px;
+    }
+
+    .card h2 {
+        font-size: 16px;
+    }
+
+}
